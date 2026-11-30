@@ -227,3 +227,13 @@ main { max-width: var(--breite); margin: 0 auto; padding: 22px 20px 48px; }
 .seite-thriller .sprachwahl a { color: #E9E6E1; border-color: #2C3038; }
 .seite-thriller .sprachwahl a:hover { border-color: #E06A66; }
 .seite-thriller .sprachwahl a[aria-current] { background: #E9E6E1; color: #08090B; border-color: #E9E6E1; }
+
+/* Reihen-Leiste (Band 1 → 2 → 3), Teil 5, 30.11.2026 */
+.reihe { margin: 4px 0 32px; }
+.reihe-leiste { list-style: none; margin: 0; }
+.reihe-leiste > li { display: flex; flex: 0 0 140px; }
+.reihe-leiste .passt-buch { flex: 1 1 auto; }
+.reihe-band { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--grau); padding: 10px 2px 0; }
+.reihe-band + .passt-titel { padding-top: 2px; }
+.reihe-hier .passt-cover { outline: 2px solid var(--a, #C9302C); outline-offset: 3px; }
+.seite-thriller .reihe-band { color: #A9A49C; }
