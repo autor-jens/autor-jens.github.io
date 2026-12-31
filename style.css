@@ -183,6 +183,10 @@ main { max-width: var(--breite); margin: 0 auto; padding: 22px 20px 48px; }
   .regal .buch3d:nth-child(n+6) { display: none; }
   .regal .buch3d { width: 18%; }
   .regal .buch3d.mitte { width: 23%; }
+  .regal-alle { gap: 1.6%; }
+  .regal-alle .buch3d:nth-child(n+6) { display: block; }
+  .regal-alle .buch3d, .regal-alle .buch3d:nth-child(even) { width: 13%; }
+  .regal-alle .buch3d.mitte { width: 17.5%; }
 }
 @media (min-width: 600px) {
   .themen { grid-template-columns: repeat(2, 1fr); }
